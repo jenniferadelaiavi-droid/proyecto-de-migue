@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pofis Pofis</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f0ff;
+    color: #21154d;
+}
+
+header {
+    background: linear-gradient(90deg, #6038c5, #a17aff);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background: #44238c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdcff;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ddd0ff;
+}
+
+h2 {
+    color: #7045c6;
+    border-bottom: 2px solid #e5d7ff;
+    padding-bottom: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin: 7px 0;
+    border: 1px solid #bda5f5;
+    border-radius: 6px;
+    width: 100%;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    background: #7950d9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #542caf;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #bda5f5;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #e8dcff;
+}
+
+blockquote {
+    background: #eee5ff;
+    padding: 20px;
+    border-left: 5px solid #8b5ce5;
+}
+
+progress {
+    width: 100%;
+    height: 25px;
+    accent-color: #8054dc;
+}
+
+footer {
+    background: #44238c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⭐ Pofis Pofis ⭐</h1>
+    <h2 style="color:white;">¡Bienvenido a mi página web!</h2>
+    <p>Una página súper bonita con formularios, textos y más cositas ✨</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#textos">Textos</a>
+    <a href="#formulario">Formulario</a>
+    <a href="#tabla">Tabla</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+
+<section id="inicio">
+    <h2>🏠 Inicio</h2>
+    <p>Esta es una página web de ejemplo creada con HTML y CSS.</p>
+    <p>¡Aquí puedes encontrar diferentes elementos comunes de una página!</p>
+    <img src="juanga.JPG.jpg" alt="juanguita" width="300">
+</section>
+
+<section id="textos">
+    <h2>📝 Tipos de texto</h2>
+
+    <h1>Texto de título grande</h1>
+    <h2>Texto de subtítulo</h2>
+
+    <p>Este es un párrafo normal.</p>
+    <p><b>Este texto está en negrita.</b></p>
+    <p><i>Este texto está en cursiva.</i></p>
+    <p><u>Este texto está subrayado.</u></p>
+    <p><s>Este texto está tachado.</s></p>
+    <p><mark>Este texto está resaltado.</mark></p>
+    <p><small>Este texto es pequeño.</small></p>
+
+    <p>Texto con <span style="color:purple;">color morado</span>.</p>
+
+    <blockquote>
+        "Haz las cosas con alegría y nunca dejes de aprender."
+    </blockquote>
+</section>
+
+<section id="formulario">
+    <h2>📋 Formulario de registro</h2>
+
+    <form onsubmit="mostrarMensaje(event)">
+
+        <label>Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre" required>
+
+        <label>Correo electrónico:</label>
+        <input type="email" placeholder="ejemplo@gmail.com" required>
+
+        <label>Contraseña:</label>
+        <input type="password" placeholder="Escribe tu contraseña" required>
+
+        <label>Edad:</label>
+        <input type="number" min="1" max="120">
+
+        <label>Fecha de nacimiento:</label>
+        <input type="date">
+
+        <p>Género:</p>
+        <label><input type="radio" name="genero"> Femenino</label>
+        <label><input type="radio" name="genero"> Masculino</label>
+        <label><input type="radio" name="genero"> Otro</label>
+
+        <p>Intereses:</p>
+        <label><input type="checkbox"> Música</label>
+        <label><input type="checkbox"> Videojuegos</label>
+        <label><input type="checkbox"> Deportes</label>
+
+        <p>País:</p>
+        <select>
+            <option>México</option>
+            <option>Argentina</option>
+            <option>Colombia</option>
+            <option>España</option>
+            <option>Chile</option>
+        </select>
+
+        <p>Color favorito:</p>
+        <input type="color" value="#8054dc">
+
+        <p>Comentario:</p>
+        <textarea rows="5" placeholder="Escribe tu comentario..."></textarea>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" required>
+            Acepto los términos y condiciones
+        </label>
+
+        <br><br>
+
+        <button type="submit">Enviar formulario</button>
+        <button type="reset">Limpiar</button>
+
+    </form>
+</section>
+
+<section>
+    <h2>📌 Lista de cosas</h2>
+
+    <h3>Lista desordenada:</h3>
+    <ul>
+        <li>Aprender HTML</li>
+        <li>Crear páginas web</li>
+        <li>Diseñar sitios bonitos</li>
+    </ul>
+
+    <h3>Lista ordenada:</h3>
+    <ol>
+        <li>Crear archivo HTML</li>
+        <li>Escribir código</li>
+        <li>Abrir en navegador</li>
+    </ol>
+</section>
+
+<section id="tabla">
+    <h2>📊 Tabla de productos</h2>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Stock</th>
+        </tr>
+
+        <tr>
+            <td>Laptop</td>
+            <td>$12,999</td>
+            <td>5</td>
+        </tr>
+
+        <tr>
+            <td>Mouse</td>
+            <td>$299</td>
+            <td>20</td>
+        </tr>
+
+        <tr>
+            <td>Teclado</td>
+            <td>$499</td>
+            <td>15</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>⭐ Otros elementos</h2>
+
+    <p>Barra de progreso:</p>
+    <progress value="70" max="100"></progress>
+
+    <p>Enlace a mi AO3:</p>
+    <a href="https://archiveofourown.org/users/Eerrrrrrmmmmmmm target="_blank">
+        Visitar 
+    </a>
+
+    <p>Botón normal:</p>
+    <button onclick="alert('¡Hola! 💜')">
+        Presióname
+    </button>
+</section>
+
+<section id="contacto">
+    <h2>📩 Contacto</h2>
+    <p>¿Quieres saber más?</p>
+    <a href="mailto:ejemplo@gmail.com">Enviar correo</a>
+</section>
+
+</main>
+
+<footer>
+    <p>💜 Pofis Pofis | Página creada con HTML y CSS 💜</p>
+    <p>2026 - Todos los derechos reservados</p>
+</footer>
+
+<script>
+function mostrarMensaje(event) {
+    event.preventDefault();
+    alert("¡Formulario enviado correctamente! 💜");
+}
+</script>
+
+</body>
+</html>
